@@ -1,0 +1,84 @@
+id,caption,tone,theme,situation,source
+1,Handing in the essay I started forty minutes ago with zero regrets,sarcastic,school,cat calmly knocks a glass off a kitchen table,claude
+2,Said I could totally handle the extra assignment,sarcastic,work,man confidently jumps over a puddle and lands right in it,claude
+3,Snooze button pressed nine times and somehow Monday still found me,sarcastic,Monday mornings,person slaps alarm clock repeatedly then pulls blanket over head,claude
+4,Our group chat the second someone mentions free pizza,sarcastic,friends,pigeons rush toward a single dropped french fry,claude
+5,Dad explaining the shortcut he swears saves ten minutes,sarcastic,family,car drives around a roundabout several times,claude
+6,Finally understood the math homework and my brain is doing a victory lap,wholesome,school,toddler runs around the living room cheering with arms raised,claude
+7,The coworker who brings cinnamon buns on Fridays deserves a statue,wholesome,work,golden retriever proudly carries a huge stick through a park,claude
+8,First sip of coffee and suddenly Monday is not so scary,wholesome,Monday mornings,sleepy kitten slowly opens its eyes in the sunlight,claude
+9,Seeing your best friend again after summer break,wholesome,friends,two dogs sprint toward each other and roll around in the grass,claude
+10,Grandma finding out I actually ate the leftovers she packed,wholesome,family,elderly woman claps and dances in her kitchen,claude
+11,The teacher said the exam would be easy. The teacher lied.,dramatic,school,man stares in shock as papers blow out of his hands,claude
+12,Watching my weekend plans disappear as the boss says one more thing,dramatic,work,sandcastle gets washed away by a wave,claude
+13,Leaving the warm bed was the hardest goodbye of my life,dramatic,Monday mornings,cat clings to a blanket as it is pulled off the bed,claude
+14,One by one the group chat cancelled and I was left standing there,dramatic,friends,last bowling pin wobbles alone and then falls,claude
+15,Mom found the empty cookie jar and the investigation has begun,dramatic,family,woman slowly turns her head and narrows her eyes at the camera,claude
+16,Me when the code runs on the first try,wholesome,work,man leaps out of his chair and spins in celebration,claude
+17,Out of office mentally since Tuesday,sarcastic,work,sloth slowly blinks while hanging from a branch,claude
+18,Presenting the slide I never actually finished,dramatic,school,man on stage freezes then slowly backs away from the microphone,claude
+19,Me pretending everything is under control while actively making things worse,sarcastic,work,Person smiling confidently while chaos unfolds around them,chatgpt
+20,"Another day, another opportunity to disappoint absolutely everyone",sarcastic,everyday life,Cat dramatically falling off a couch,chatgpt
+21,"I came, I saw, I immediately forgot why I was here",comedic,everyday life,Person entering a room and suddenly looking confused,chatgpt
+22,Sometimes the silence says everything I cannot bring myself to explain,sad,relationships,Person sitting alone by a rainy window,chatgpt
+23,Smiling on the outside while my playlist knows the truth,melancholic,emotions,Person forcing a smile while looking out a window,chatgpt
+24,"I have absolutely no idea what I'm doing, but look at me go",confident,ambition,Person walking dramatically into a room,chatgpt
+25,My social battery has officially left the building,dramatic,social life,Person dramatically collapsing onto a sofa after a party,chatgpt
+26,Me waiting for life to get its act together,hopeful,future,Person staring hopefully at the sunrise,chatgpt
+27,"One tiny win at a time, we're getting somewhere",hopeful,motivation,Small dog proudly completing a simple obstacle,chatgpt
+28,"I said I was fine, not that I was available",passive aggressive,boundaries,Person ignoring repeated phone notifications,chatgpt
+29,"Interesting choice. Couldn't be me, but fascinating nonetheless",passive aggressive,judgment,Person giving a suspicious side eye,chatgpt
+30,"Today I choose peace, mostly because I'm too tired to fight",peaceful,mental health,Cat sleeping peacefully in a sunny spot,chatgpt
+31,"No thoughts, no plans, just vibes and questionable snacks",carefree,lifestyle,Person relaxing on a couch surrounded by snacks,chatgpt
+32,Plot twist: the problem was me all along,self aware,personal growth,Person slowly realizing something while staring into space,chatgpt
+33,"I really thought I was being mysterious, but I was just awkward",self deprecating,social life,Person awkwardly waving at someone across a room,chatgpt
+34,Me rehearsing a conversation that will probably never happen,anxious,relationships,Person talking to themselves in front of a mirror,chatgpt
+35,Bro really thought he ate,gen_z,social media,Person proudly showing off something hilariously mediocre,chatgpt
+36,It's giving unemployed final boss,gen_z,work,Person dramatically lying on a couch surrounded by snacks,chatgpt
+37,"Chat, are we cooked?",brainrot,existential crisis,Person staring blankly at a burning piece of toast,chatgpt
+38,Bro is NOT beating the allegations,brainrot,drama,Cat caught knocking over a flower pot,chatgpt
+39,Not me romanticizing my life while actively ruining it,ironic,lifestyle,Person dramatically walking through rain holding an iced coffee,chatgpt
+40,The lore goes deeper than anyone expected,mysterious,friendship,Person revealing an absurd collection of screenshots on their phone,chatgpt
+41,POV: You finally match someone's energy and they disappear,relatable,relationships,Person enthusiastically waving at an empty room,chatgpt
+42,I fear this is my Roman Empire,obsessive,pop culture,Person staring intensely at an old embarrassing photo,chatgpt
+43,Serving absolutely nothing but somehow making it iconic,slay,fashion,Person posing confidently in a ridiculous outfit,chatgpt
+44,Me after doing the bare minimum and expecting a Netflix documentary,delusional,self improvement,Person dramatically celebrating after completing one tiny task,chatgpt
+45,Checking my bank account after swearing I would save money this month,self-deprecating,finance,person slowly peeks through fingers while looking at a phone,gemini
+46,Me pretending I understood the lecture while staring at the whiteboard,dry,school,dog tilts its head in complete confusion at a screen,gemini
+47,Opening the fridge for the fourth time expecting new food to appear,deadpan,food,raccoon stares blankly into an empty cooler,gemini
+48,Sending a risky text and immediately putting my phone in another room,anxious,social,person tosses phone onto a bed and runs away,gemini
+49,Me walking into the gym on Monday after skipping all last week,confident,fitness,cat struts down a hallway wearing tiny sunglasses,gemini
+50,Watching my code compile on the first try with zero errors,suspicious,tech,owl narrows its eyes and slowly turns toward the camera,gemini
+51,Telling myself I will just watch one episode before bed,ironic,entertainment,person blinks and the clock outside jumps to sunrise,gemini
+52,Hearing a weird noise from my car and turning up the radio,avoidant,everyday life,driver nods casually while looking straight ahead,gemini
+53,Trying to look busy when the manager walks past my desk,panicked,work,office worker aggressively clicks an empty spreadsheet,gemini
+54,Finally closing forty-seven browser tabs after finishing the assignment,relieved,school,person leans back in a chair with hands behind their head,gemini
+55,When the alarm goes off before my brain has finished loading,grumpy,everyday life,cat squints angrily from underneath a pillow,gemini
+56,Watching the last slice of pizza disappear while I look away,melancholic,food,puppy stares longingly at an empty cardboard box,gemini
+57,Walking away smoothly after tripping over completely flat ground,embarrassed,everyday life,skater stumbles then immediately fixes their hair,gemini
+58,Me entering the final exam fueled by three hours of sleep and optimism,chaotic,school,hamster runs at full speed on a spinning wheel,gemini
+59,POV: you said you would start the assignment early,sarcastic,school,student stares at a blank laptop screen as a loading wheel spins,claude
+60,Tell me you have a group project without telling me,sarcastic,school,one person pushes a heavy cart while three others ride on it,claude
+61,The way I said I was five minutes away while still in bed,sarcastic,friends,person sprints out the door with only one shoe on,claude
+62,Not me checking my bank account after one weekend in town,dramatic,weekends,man slowly lowers his phone and stares into the distance,claude
+63,Nobody: Absolutely nobody: Me at 2 am researching penguin facts,sarcastic,late nights,person lit by a laptop glow nods intensely,claude
+64,Main character energy walking into Monday with an iced coffee,wholesome,Monday mornings,woman struts down a city sidewalk in slow motion,claude
+65,It's giving final boss energy,dramatic,work,manager walks into a meeting room in slow motion as the lights flicker,claude
+66,Me: I will only watch one episode. Also me at 4 am:,sarcastic,late nights,person under a blanket stares wide-eyed at a glowing TV,claude
+67,Rare footage of me leaving the house voluntarily,sarcastic,weekends,cat cautiously steps outside then immediately runs back in,claude
+68,This is my emotional support playlist and I will not be taking questions,wholesome,friends,person dances alone with headphones in a kitchen,claude
+69,When the group chat finally agrees on a plan,wholesome,friends,crowd cheers and throws confetti into the air,claude
+70,POV: mom said we have food at home,dramatic,family,child presses face against a fast food restaurant window,claude
+71,Living my best life on a budget of twelve crowns,wholesome,weekends,person happily eats instant noodles on a balcony at sunset,claude
+72,Hot take: naps are a personality trait,sarcastic,weekends,dog falls asleep mid-chew with food still in its mouth,claude
+73,The audacity of this alarm,dramatic,Monday mornings,man glares at a ringing phone on the nightstand,claude
+74,Plot twist nobody asked for: the printer works today,dramatic,work,office workers gather around a printer in silent amazement,claude
+75,Core memory unlocked: class ended early,wholesome,school,students jump up from their desks and run out cheering,claude
+76,Brain at 3 am replaying something I said in 2014,dramatic,late nights,person lies in bed with eyes wide open staring at the ceiling,claude
+77,Delulu is the solulu and the exam is tomorrow,sarcastic,exams,student calmly reads a comic on top of a pile of textbooks,claude
+78,Healing my inner child one ball pit at a time,wholesome,weekends,adult happily dives into a colorful ball pit,claude
+79,POV: you told the barber just a little off the top,comedy,weekends,man stares in horror at his reflection after a haircut,claude
+80,Me pretending to understand the IKEA instructions,comedy,home,person holds a single screw and looks at a pile of furniture parts,claude
+81,Tell me you skipped leg day without telling me,comedy,gym,man with huge arms wobbles on very thin legs,claude
+82,Nobody: My dog at 6 am demanding breakfast like rent is due,comedy,pets,dog stares intensely at a sleeping person from the edge of the bed,claude
+83,The confidence of someone who has never read the terms and conditions,comedy,technology,man clicks accept with a big grin and spins around in his chair,claude
