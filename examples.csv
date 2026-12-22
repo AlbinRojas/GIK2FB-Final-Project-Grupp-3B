@@ -1,84 +1,79 @@
-id,caption,tone,theme,situation,source
-1,Handing in the essay I started forty minutes ago with zero regrets,sarcastic,school,cat calmly knocks a glass off a kitchen table,claude
-2,Said I could totally handle the extra assignment,sarcastic,work,man confidently jumps over a puddle and lands right in it,claude
-3,Snooze button pressed nine times and somehow Monday still found me,sarcastic,Monday mornings,person slaps alarm clock repeatedly then pulls blanket over head,claude
-4,Our group chat the second someone mentions free pizza,sarcastic,friends,pigeons rush toward a single dropped french fry,claude
-5,Dad explaining the shortcut he swears saves ten minutes,sarcastic,family,car drives around a roundabout several times,claude
-6,Finally understood the math homework and my brain is doing a victory lap,wholesome,school,toddler runs around the living room cheering with arms raised,claude
-7,The coworker who brings cinnamon buns on Fridays deserves a statue,wholesome,work,golden retriever proudly carries a huge stick through a park,claude
-8,First sip of coffee and suddenly Monday is not so scary,wholesome,Monday mornings,sleepy kitten slowly opens its eyes in the sunlight,claude
-9,Seeing your best friend again after summer break,wholesome,friends,two dogs sprint toward each other and roll around in the grass,claude
-10,Grandma finding out I actually ate the leftovers she packed,wholesome,family,elderly woman claps and dances in her kitchen,claude
-11,The teacher said the exam would be easy. The teacher lied.,dramatic,school,man stares in shock as papers blow out of his hands,claude
-12,Watching my weekend plans disappear as the boss says one more thing,dramatic,work,sandcastle gets washed away by a wave,claude
-13,Leaving the warm bed was the hardest goodbye of my life,dramatic,Monday mornings,cat clings to a blanket as it is pulled off the bed,claude
-14,One by one the group chat cancelled and I was left standing there,dramatic,friends,last bowling pin wobbles alone and then falls,claude
-15,Mom found the empty cookie jar and the investigation has begun,dramatic,family,woman slowly turns her head and narrows her eyes at the camera,claude
-16,Me when the code runs on the first try,wholesome,work,man leaps out of his chair and spins in celebration,claude
-17,Out of office mentally since Tuesday,sarcastic,work,sloth slowly blinks while hanging from a branch,claude
-18,Presenting the slide I never actually finished,dramatic,school,man on stage freezes then slowly backs away from the microphone,claude
-19,Me pretending everything is under control while actively making things worse,sarcastic,work,Person smiling confidently while chaos unfolds around them,chatgpt
-20,"Another day, another opportunity to disappoint absolutely everyone",sarcastic,everyday life,Cat dramatically falling off a couch,chatgpt
-21,"I came, I saw, I immediately forgot why I was here",comedic,everyday life,Person entering a room and suddenly looking confused,chatgpt
-22,Sometimes the silence says everything I cannot bring myself to explain,sad,relationships,Person sitting alone by a rainy window,chatgpt
-23,Smiling on the outside while my playlist knows the truth,melancholic,emotions,Person forcing a smile while looking out a window,chatgpt
-24,"I have absolutely no idea what I'm doing, but look at me go",confident,ambition,Person walking dramatically into a room,chatgpt
-25,My social battery has officially left the building,dramatic,social life,Person dramatically collapsing onto a sofa after a party,chatgpt
-26,Me waiting for life to get its act together,hopeful,future,Person staring hopefully at the sunrise,chatgpt
-27,"One tiny win at a time, we're getting somewhere",hopeful,motivation,Small dog proudly completing a simple obstacle,chatgpt
-28,"I said I was fine, not that I was available",passive aggressive,boundaries,Person ignoring repeated phone notifications,chatgpt
-29,"Interesting choice. Couldn't be me, but fascinating nonetheless",passive aggressive,judgment,Person giving a suspicious side eye,chatgpt
-30,"Today I choose peace, mostly because I'm too tired to fight",peaceful,mental health,Cat sleeping peacefully in a sunny spot,chatgpt
-31,"No thoughts, no plans, just vibes and questionable snacks",carefree,lifestyle,Person relaxing on a couch surrounded by snacks,chatgpt
-32,Plot twist: the problem was me all along,self aware,personal growth,Person slowly realizing something while staring into space,chatgpt
-33,"I really thought I was being mysterious, but I was just awkward",self deprecating,social life,Person awkwardly waving at someone across a room,chatgpt
-34,Me rehearsing a conversation that will probably never happen,anxious,relationships,Person talking to themselves in front of a mirror,chatgpt
-35,Bro really thought he ate,gen_z,social media,Person proudly showing off something hilariously mediocre,chatgpt
-36,It's giving unemployed final boss,gen_z,work,Person dramatically lying on a couch surrounded by snacks,chatgpt
-37,"Chat, are we cooked?",brainrot,existential crisis,Person staring blankly at a burning piece of toast,chatgpt
-38,Bro is NOT beating the allegations,brainrot,drama,Cat caught knocking over a flower pot,chatgpt
-39,Not me romanticizing my life while actively ruining it,ironic,lifestyle,Person dramatically walking through rain holding an iced coffee,chatgpt
-40,The lore goes deeper than anyone expected,mysterious,friendship,Person revealing an absurd collection of screenshots on their phone,chatgpt
-41,POV: You finally match someone's energy and they disappear,relatable,relationships,Person enthusiastically waving at an empty room,chatgpt
-42,I fear this is my Roman Empire,obsessive,pop culture,Person staring intensely at an old embarrassing photo,chatgpt
-43,Serving absolutely nothing but somehow making it iconic,slay,fashion,Person posing confidently in a ridiculous outfit,chatgpt
-44,Me after doing the bare minimum and expecting a Netflix documentary,delusional,self improvement,Person dramatically celebrating after completing one tiny task,chatgpt
-45,Checking my bank account after swearing I would save money this month,self-deprecating,finance,person slowly peeks through fingers while looking at a phone,gemini
-46,Me pretending I understood the lecture while staring at the whiteboard,dry,school,dog tilts its head in complete confusion at a screen,gemini
-47,Opening the fridge for the fourth time expecting new food to appear,deadpan,food,raccoon stares blankly into an empty cooler,gemini
-48,Sending a risky text and immediately putting my phone in another room,anxious,social,person tosses phone onto a bed and runs away,gemini
-49,Me walking into the gym on Monday after skipping all last week,confident,fitness,cat struts down a hallway wearing tiny sunglasses,gemini
-50,Watching my code compile on the first try with zero errors,suspicious,tech,owl narrows its eyes and slowly turns toward the camera,gemini
-51,Telling myself I will just watch one episode before bed,ironic,entertainment,person blinks and the clock outside jumps to sunrise,gemini
-52,Hearing a weird noise from my car and turning up the radio,avoidant,everyday life,driver nods casually while looking straight ahead,gemini
-53,Trying to look busy when the manager walks past my desk,panicked,work,office worker aggressively clicks an empty spreadsheet,gemini
-54,Finally closing forty-seven browser tabs after finishing the assignment,relieved,school,person leans back in a chair with hands behind their head,gemini
-55,When the alarm goes off before my brain has finished loading,grumpy,everyday life,cat squints angrily from underneath a pillow,gemini
-56,Watching the last slice of pizza disappear while I look away,melancholic,food,puppy stares longingly at an empty cardboard box,gemini
-57,Walking away smoothly after tripping over completely flat ground,embarrassed,everyday life,skater stumbles then immediately fixes their hair,gemini
-58,Me entering the final exam fueled by three hours of sleep and optimism,chaotic,school,hamster runs at full speed on a spinning wheel,gemini
-59,POV: you said you would start the assignment early,sarcastic,school,student stares at a blank laptop screen as a loading wheel spins,claude
-60,Tell me you have a group project without telling me,sarcastic,school,one person pushes a heavy cart while three others ride on it,claude
-61,The way I said I was five minutes away while still in bed,sarcastic,friends,person sprints out the door with only one shoe on,claude
-62,Not me checking my bank account after one weekend in town,dramatic,weekends,man slowly lowers his phone and stares into the distance,claude
-63,Nobody: Absolutely nobody: Me at 2 am researching penguin facts,sarcastic,late nights,person lit by a laptop glow nods intensely,claude
-64,Main character energy walking into Monday with an iced coffee,wholesome,Monday mornings,woman struts down a city sidewalk in slow motion,claude
-65,It's giving final boss energy,dramatic,work,manager walks into a meeting room in slow motion as the lights flicker,claude
-66,Me: I will only watch one episode. Also me at 4 am:,sarcastic,late nights,person under a blanket stares wide-eyed at a glowing TV,claude
-67,Rare footage of me leaving the house voluntarily,sarcastic,weekends,cat cautiously steps outside then immediately runs back in,claude
-68,This is my emotional support playlist and I will not be taking questions,wholesome,friends,person dances alone with headphones in a kitchen,claude
-69,When the group chat finally agrees on a plan,wholesome,friends,crowd cheers and throws confetti into the air,claude
-70,POV: mom said we have food at home,dramatic,family,child presses face against a fast food restaurant window,claude
-71,Living my best life on a budget of twelve crowns,wholesome,weekends,person happily eats instant noodles on a balcony at sunset,claude
-72,Hot take: naps are a personality trait,sarcastic,weekends,dog falls asleep mid-chew with food still in its mouth,claude
-73,The audacity of this alarm,dramatic,Monday mornings,man glares at a ringing phone on the nightstand,claude
-74,Plot twist nobody asked for: the printer works today,dramatic,work,office workers gather around a printer in silent amazement,claude
-75,Core memory unlocked: class ended early,wholesome,school,students jump up from their desks and run out cheering,claude
-76,Brain at 3 am replaying something I said in 2014,dramatic,late nights,person lies in bed with eyes wide open staring at the ceiling,claude
-77,Delulu is the solulu and the exam is tomorrow,sarcastic,exams,student calmly reads a comic on top of a pile of textbooks,claude
-78,Healing my inner child one ball pit at a time,wholesome,weekends,adult happily dives into a colorful ball pit,claude
-79,POV: you told the barber just a little off the top,comedy,weekends,man stares in horror at his reflection after a haircut,claude
-80,Me pretending to understand the IKEA instructions,comedy,home,person holds a single screw and looks at a pile of furniture parts,claude
-81,Tell me you skipped leg day without telling me,comedy,gym,man with huge arms wobbles on very thin legs,claude
-82,Nobody: My dog at 6 am demanding breakfast like rent is due,comedy,pets,dog stares intensely at a sleeping person from the edge of the bed,claude
-83,The confidence of someone who has never read the terms and conditions,comedy,technology,man clicks accept with a big grin and spins around in his chair,claude
+id,caption,setup,turn,ending,emotion_arc,reaction_type,vibe,tone,theme
+56,Delulu is the solulu: AI will write my whole thesis for me,A man lies relaxed in a hammock.,A robot vacuum next to him keeps bumping into a wall.,He stays in the hammock without looking.,relaxed -> oblivious,denial,"lazy, oblivious",sarcastic,school
+57,Us using AI to write memes about AI for an AI course,A dog starts chasing its own tail.,It spins faster and faster in circles.,It keeps spinning without catching it.,excited -> dizzy,chaos,"silly, pointless",comedy,school
+58,Me saying please and thank you to ChatGPT just in case,A man stands in front of a vending machine.,He bows deeply to it.,He straightens up and waits politely.,nervous -> respectful,awkward,"polite, absurd",comedy,technology
+59,The AI confidently giving me a source that does not exist,A dog walks up holding an empty food bowl.,It proudly sets the bowl down like a gift.,It looks up waiting for praise.,confident -> proud,overconfidence,"proud, clueless",sarcastic,technology
+60,Asking AI to fix one line and it rewrites my entire project,A cat sits on a shelf next to a cup.,It nudges the cup and the whole shelf collapses.,Everything lies on the floor around the cat.,curious -> shocked,chaos,"destructive, chaotic",comedy,technology
+61,Teacher: did you write this essay yourself? Me:,A parrot is being looked at by someone.,It slowly turns its head away.,It starts whistling as if nothing happened.,caught -> innocent,denial,"guilty, sneaky",sarcastic,school
+62,Me after watching one prompt engineering tutorial,A man in a lab coat stands at a control panel.,He dramatically flips a tiny switch.,He looks around proudly.,focused -> proud,overconfidence,"dramatic, self-important",comedy,technology
+63,POV: the AI detector flagged the essay I actually wrote myself,A man stands outside.,He spreads his arms wide.,He stares up at the sky in disbelief.,confused -> outraged,shock,"unfair, frustrated",sarcastic,school
+64,Actual footage of the AI processing my 3 am question,An old modem sits on a dusty desk.,Its lights blink very slowly.,Nothing else happens.,waiting -> waiting,unbothered,"bored, patient",comedy,technology
+65,The AI giving me 47 bullet points for a yes or no question,A man holds a rolled-up scroll.,He unrolls it and it reaches the floor.,The scroll keeps rolling across the room.,ready -> overwhelmed,dramatic,"excessive, ridiculous",comedy,technology
+66,Delulu is the solulu and I'm definitely getting an A on this exam,A man stands on a tightrope lying flat on the ground.,He balances carefully with his arms out.,He looks proud as if he did something hard.,focused -> proud,overconfidence,"delusional, proud",sarcastic,school
+67,Thinking my crush liked my story on purpose because delulu is the solulu,A dog sees its own reflection.,It starts wagging its tail wildly.,It keeps staring happily at the reflection.,curious -> excited,excitement,"hopeful, naive",comedy,dating
+68,Delulu is the solulu: my bank account will fix itself,A man holds a watering can next to a plant.,He calmly waters the plastic plant.,"He nods, satisfied.",calm -> satisfied,denial,"calm, pointless",sarcastic,finance
+69,When that random person from school is genuinely in your dream for no reason,A dog is sleeping.,It wakes up suddenly.,It looks around the room with suspicion.,sleepy -> suspicious,confusion,"suspicious, puzzled",comedy,school
+70,POV: mom said we have food at home,A child stands outside a fast food restaurant.,The child presses their face against the window.,The child keeps staring inside.,hopeful -> longing,dramatic,"sad, longing",dramatic,family
+71,Living my best life on a budget of twelve crowns,A person sits on a balcony at sunset.,They eat instant noodles with a big smile.,They lean back looking content.,relaxed -> content,unbothered,"cozy, content",wholesome,weekends
+72,Hot take: naps are a personality trait,A dog is chewing food.,It slowly falls asleep mid-chew.,It sleeps with food still in its mouth.,sleepy -> asleep,giving up,"lazy, cozy",sarcastic,weekends
+73,The audacity of this alarm,A phone rings on a nightstand.,A man opens his eyes.,He glares at the phone without moving.,asleep -> annoyed,dramatic,"grumpy, offended",dramatic,Monday mornings
+74,Plot twist nobody asked for: the printer works today,Office workers walk up to a printer.,The printer works without a problem.,They stare at it in silent amazement.,doubtful -> amazed,shock,"surprised, absurd",dramatic,work
+75,Core memory unlocked: class ended early,Students sit at their desks.,They suddenly jump up.,They run out of the room cheering.,bored -> overjoyed,excitement,"happy, free",wholesome,school
+76,Brain at 3 am replaying something I said in 2014,A person lies in bed in the dark.,Their eyes are wide open.,They keep staring at the ceiling.,tired -> anxious,regret,"sleepless, anxious",dramatic,late nights
+77,Delulu is the solulu and the exam is tomorrow,A pile of textbooks is on a desk.,A student sits on top of it reading a comic.,The student keeps reading calmly.,calm -> calm,denial,"careless, relaxed",sarcastic,exams
+78,Healing my inner child one ball pit at a time,An adult stands next to a colorful ball pit.,They dive in happily.,They lie in the balls smiling.,excited -> joyful,excitement,"playful, happy",wholesome,weekends
+79,POV: you told the barber just a little off the top,A man sits in a barber chair.,He sees his reflection.,He stares at it in horror.,hopeful -> horrified,shock,"betrayed, horrified",comedy,weekends
+80,Me pretending to understand the IKEA instructions,A person sits among furniture parts.,They hold up a single screw.,"They look at the pile, completely lost.",confident -> lost,confusion,"overwhelmed, puzzled",comedy,home
+81,Tell me you skipped leg day without telling me,A man with huge arms stands up.,His very thin legs start to wobble.,He struggles to keep his balance.,proud -> unstable,fail,"insecure, silly",comedy,gym
+82,Nobody: My dog at 6 am demanding breakfast like rent is due,A person is sleeping in bed.,A dog stares intensely from the edge of the bed.,The dog keeps staring without blinking.,patient -> demanding,dramatic,"impatient, intense",comedy,pets
+83,The confidence of someone who has never read the terms and conditions,A man sits at a computer.,He clicks accept with a big grin.,He spins around in his chair.,careless -> happy,overconfidence,"carefree, naive",comedy,technology
+84,That's a bold strategy for someone with zero qualifications,A pigeon walks into an office meeting.,It struts confidently across the table.,Everyone watches it in silence.,bold -> proud,overconfidence,"bold, absurd",sarcastic,work
+85,I fear I've peaked and it's only Tuesday,A dog chases a tennis ball.,It catches the ball.,It celebrates wildly.,focused -> ecstatic,excitement,"triumphant, energetic",comedic,work
+86,"Lowkey thriving, highkey making it up as I go",A duck swims in a river.,The strong current pushes against it.,It keeps paddling confidently without moving forward.,determined -> determined,unbothered,"stubborn, hopeful",confident,self improvement
+87,"I didn't choose the chaos, but apparently it chose me",Someone starts baking in a kitchen.,Flour flies everywhere.,The whole kitchen is covered in flour.,hopeful -> overwhelmed,chaos,"overwhelmed, chaotic",chaotic,everyday life
+88,"We listen and we don't judge. Actually, we might judge a little",A cat wearing sunglasses sits in a room.,A group of cats turns to look at it.,They all stare at it suspiciously.,curious -> judgmental,awkward,"judgy, awkward",judgmental,friendship
+89,Delulu is the solulu and I refuse to elaborate,A hamster gets on its wheel.,It runs fast and confidently.,The wheel keeps spinning and it goes nowhere.,determined -> determined,denial,"delusional, busy",brainrot,relationships
+90,Bro spawned into the wrong side quest,A tourist walks into a town square.,People in medieval costumes surround them.,The tourist stands still looking confused.,casual -> confused,confusion,"lost, absurd",brainrot,gaming
+91,Me: I'm always so tired *actual footage of me at 3 am*,It is night next to a trash can.,A raccoon climbs into the trash can.,It happily digs through the trash.,sneaky -> happy,sneaky,"energetic, mischievous",comedy,everyday life
+92,Me: I don't understand how I'm broke *actual footage of me on payday*,A man stands on a crowded street holding money.,He throws the money into the air.,The bills fall around him.,excited -> careless,chaos,"reckless, euphoric",sarcastic,finance
+93,My dad: I'm a great driver *actual footage of him parking*,A bumper car starts driving.,It crashes into every car around it.,It keeps going as if nothing happened.,confident -> chaotic,fail,"chaotic, reckless",comedy,family
+94,Me: I'm a calm and patient person *actual footage of me in traffic*,A small dog stands behind a fence.,It starts barking furiously.,It keeps barking without stopping.,calm -> furious,dramatic,"furious, unhinged",sarcastic,everyday life
+95,Coach: just stay focused out there *actual footage of my focus*,A golden retriever runs across a field.,It sees a butterfly.,It stops and follows the butterfly instead.,focused -> distracted,fail,"distracted, happy",comedy,sports
+96,Me: I'll only buy what is on the list *actual footage of me at IKEA*,A kid walks into a candy store.,The kid grabs everything they can reach.,Their arms are full of candy.,excited -> overloaded,chaos,"greedy, chaotic",comedy,shopping
+97,Me: this year I'll stay chill at Christmas dinner *actual footage of me*,A volcano stands quiet.,It starts to rumble.,It erupts with smoke and lava.,calm -> explosive,dramatic,"furious, intense",sarcastic,holidays
+98,My teammates: we got this *actual footage of our teamwork*,Three penguins walk together.,They bump into each other.,All three fall over.,confident -> collapsed,fail,"embarrassed, chaotic",sarcastic,gaming
+99,Me: I'm going to bed early tonight *actual footage of me at midnight*,A bat hangs upside down at night.,Its eyes are wide open.,It stays fully awake and alert.,tired -> wide awake,denial,"restless, alert",comedy,late nights
+100,Me: I'm totally ready for the presentation *actual footage of my preparation*,A toddler builds a tower of blocks.,The tower immediately falls.,The toddler looks at the pile.,proud -> defeated,fail,"unprepared, defeated",sarcastic,school
+101,Waving back at someone who was waving at the person behind me,A turtle sees something in front of it.,It slowly pulls its head into its shell.,It stays hidden in the shell.,friendly -> embarrassed,cringe,"awkward, shy",comedy,everyday life
+102,Saying you too when the waiter says enjoy your meal,A cat sits next to a couch.,It slowly slides underneath.,It disappears completely.,awkward -> hiding,cringe,"embarrassed, shy",comedy,food
+103,The silence after my joke in the group call,An empty parking lot is quiet.,A single leaf drifts slowly across it.,Nothing else moves.,hopeful -> empty,awkward,"awkward, deflated",sarcastic,work
+104,Accidentally liking a photo from 2017 while scrolling someone's profile,A squirrel holds a nut.,It drops the nut.,It freezes completely still.,relaxed -> panicked,panic,"stunned, panicked",comedy,dating
+105,Teacher: any questions? Me who understood nothing:,A frog sits on a lily pad.,It blinks slowly.,It stays perfectly still.,blank -> blank,confusion,"blank, clueless",sarcastic,school
+106,Hearing my own voice in a voice message,A dog stands in a room.,It hears a strange noise.,It jumps backwards in shock.,calm -> startled,shock,"startled, uneasy",comedy,technology
+107,Pushing the door that clearly says pull while everyone watches,A seal tries to climb a rock.,It flops against the rock again and again.,It still has not made it up.,determined -> embarrassed,fail,"stubborn, embarrassed",comedy,everyday life
+108,The group chat going silent right after I sent a long message,A stage is lit by a single spotlight.,Nobody walks onto the stage.,The stage stays empty and silent.,hopeful -> ignored,awkward,"lonely, ignored",sarcastic,friends
+109,Walking at the same pace as a stranger for way too long,Two ducks waddle next to each other.,They keep exactly the same pace.,They keep walking side by side in sync.,normal -> awkward,awkward,"awkward, uncomfortable",comedy,everyday life
+110,My face when the manager asks if I have a minute,A lemur sits on a branch.,It suddenly freezes.,It stares with huge round eyes.,relaxed -> alarmed,panic,"nervous, stunned",sarcastic,work
+111,Forgetting someone's name two seconds after they said it,A computer screen freezes.,A loading wheel appears.,The wheel keeps spinning forever.,normal -> blank,confusion,"blank, stuck",comedy,friends
+112,The camera turning on in a meeting while I'm still in pajamas,A cat sits calmly.,Something startles it.,It leaps straight up into the air.,calm -> panicked,panic,"startled, chaotic",comedy,work
+113,Getting called on in class right after zoning out,A dog is fast asleep.,It wakes up with a jolt.,It looks around confused.,asleep -> confused,confusion,"confused, caught off guard",sarcastic,school
+114,Hitting send and then spotting the typo in the first word,A man holds an ice cream cone.,The scoop falls off.,He watches it lying on the ground.,happy -> regretful,regret,"disappointed, helpless",comedy,technology
+115,When the card gets declined and the line behind me is long,A chameleon sits in front of a wall.,It slowly changes color.,It blends into the wall.,exposed -> hiding,cringe,"embarrassed, sneaky",sarcastic,shopping
+116,How AI feels after completing all your assignments and passing the exams only to take your job at the end,A dog wags its tail sweetly at its owner.,It grabs the sandwich off the owner's plate.,It runs away with it.,sweet -> sneaky,sneaky,"betrayed, sneaky",sarcastic,technology
+117,When you accidentally choose a degree in a field that isn't hiring,A man walks proudly to a door.,He opens it.,There is a brick wall behind it.,proud -> stuck,regret,"hopeless, ironic",sarcastic,school
+118,When the AI bubble finally pops,A giant inflatable stands over a crowd.,It starts to deflate.,It collapses onto the crowd.,impressive -> collapsed,chaos,"dramatic, inevitable",sarcastic,technology
+119,Is this hope for the future in the room with us now?,A man stands in an empty room.,He slowly looks around.,He finds nothing.,hopeful -> doubtful,confusion,"skeptical, empty",sarcastic,everyday life
+120,My dental plan is I guess I'll just chew on this side of my mouth from now on,A hamster holds a carrot.,It nibbles carefully on only one side.,It keeps avoiding the other side.,careful -> resigned,giving up,"cautious, resigned",sarcastic,finance
+121,We need a slur for people who use ChatGPT for everything,A man holds two shoes.,He asks a robot which one to put on first.,He waits for the robot's answer.,unsure -> dependent,confusion,"helpless, absurd",sarcastic,technology
+122,I can't go the rest of my life asking if it's AI or not,A cat sees a cucumber on the floor.,It stares at it suspiciously.,It keeps staring for a very long time.,curious -> suspicious,confusion,"suspicious, paranoid",comedy,technology
+123,When I'm already adding water to my shampoo bottle and my coworkers start talking about doing a secret santa,A man opens his wallet.,It is empty.,He closes it and stares into the distance.,hopeful -> defeated,giving up,"broke, defeated",sarcastic,work
+124,Millennials pulling out their laptop when they need to make a big purchase,A man sits down at a desk.,He cracks his knuckles.,He puts on reading glasses and gets ready.,casual -> serious,dramatic,"serious, focused",comedy,shopping
+125,Locals who live in a city whose economy is based entirely on tourism when they see a tourist in town:,A man holds a bag of fries.,A flock of seagulls notices him.,They all turn their heads toward him.,idle -> eager,excitement,"eager, opportunistic",comedy,travel
+126,Mom: Come help me get the groceries out of the car. Me:,A cat is about to be picked up.,It suddenly goes limp.,It lies flat on the floor.,normal -> playing dead,denial,"lazy, dramatic",comedy,family
+127,Management: If you decide to take your vacation days you'll be leaving us all extremely short staffed. Me:,A man stands on a departing boat.,He waves goodbye with a huge smile.,The boat sails away.,relaxed -> free,unbothered,"free, cheerful",sarcastic,work
+128,"Winter fans be like: Ahh yes, 4 pm",The sun is going down.,A vampire steps outside.,It stretches happily in the dark.,sleepy -> energized,excitement,"gloomy, happy",comedy,winter
+129,Your secret is safe with me because I lowkey zoned out,Someone talks to a sloth.,The sloth stares blankly into space.,It does not react at all.,attentive -> zoned out,unbothered,"blank, sleepy",comedy,friends
+130,"When someone asks me how my day is going, I'm like…",A man watches his car get towed away.,He turns to the camera.,He gives a thumbs up with a forced smile.,stressed -> fake fine,denial,"ironic, forced",sarcastic,everyday life
+131,Me getting dressed to go to work when there's an 8 year old YouTuber that made $26 million this year,A man stands in front of a mirror.,He slowly buttons his shirt.,He stares blankly at his reflection.,tired -> empty,giving up,"hopeless, numb",sarcastic,work
+132,"When you try to leave work a little early, but your boss reminds you that you have 7 hours left…",A turtle crosses a road.,It stops halfway.,It slowly turns around.,hopeful -> defeated,giving up,"tired, defeated",sarcastic,work
+133,Hard work gives you a special kind of glow. My glow:,A flower sits in a pot.,It starts to wilt.,It droops over the edge of the pot.,fresh -> exhausted,giving up,"tired, drained",comedy,work
